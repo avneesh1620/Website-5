@@ -1,0 +1,226 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: 200;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 20px;
+    box-shadow: 0px 20px 20px 1px lightgray;
+}
+
+.list{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style-type: none;
+}
+
+.list li a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.list li a:hover{
+    font-weight: bold;
+}
+
+.menu_box{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* sell section */
+
+.sell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    position: relative;
+}
+
+.sell img {
+    margin-top: -140px;
+}
+
+.sell .detail_btn {
+    padding: 15px 35px;
+    background-color: black;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    margin-top: 35px;
+    cursor: pointer;
+}
+
+/* fav section */
+.fav {
+    padding: 0 100px;
+    margin-top: 150px;
+}
+
+.fav .fav_head {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 400px;
+}
+
+.fav .sell_card {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 70px;
+}
+
+.fav .sell_card .card1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.fav .sell_card .card1 img {
+    width: 350px;
+    height: 450px;
+}
+
+.fav .dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+
+/* ceo */
+
+.ceo {
+    background-image: url("https://themewagon.github.io/furnish/assets/images/couch-with-cushions-glass-table.jpg");
+    width: 100%;
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 170px;
+}
+
+.about_ceo {
+    width: 700px;
+    height: 170px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+    justify-content: center;
+}
+
+.ceo .ceo_box {
+    display: flex;
+    justify-content: center;
+    padding-top: 130px;
+}
+
+/* newsletter */
+.newsletter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 90px;
+}
+
+.newsletter .email_box {
+    margin-top: 20px;
+    display: flex;
+    gap: 0;
+    align-items: center;
+}
+
+.newsletter .email_box input {
+    padding: 12px;
+    color: gray;
+    border: 1px solid gray;
+}
+
+.newsletter .email_box .sub_btn {
+    padding: 14px 30px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+/* footer */
+footer {
+    padding: 40px 90px;
+    background-color: rgb(34, 33, 33);
+    margin-top: 120px;
+    padding-bottom: 50px;
+}
+
+footer .top_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .top_footer .footer_list {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style-type: none;
+    color: gray;
+}
+
+footer .mid_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+footer .mid_footer .social {
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+footer .mid_footer .social i {
+    border: 1px solid white;
+    padding: 13px;
+}
+
+footer .bottom_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+footer .last_footer{
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: gray;
+}
+
+footer .last_footer .policy{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}

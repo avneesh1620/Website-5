@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: 200;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 20px;
+    box-shadow: 0px 20px 20px 1px lightgray;
+}
+
+.list{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style-type: none;
+}
+
+.list li a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.list li a:hover{
+    font-weight: bold;
+}
+
+.menu_box{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/* footer */
+
+footer {
+    padding: 40px 90px;
+    background-color: rgb(34, 33, 33);
+    margin-top: 120px;
+    padding-bottom: 50px;
+}
+
+footer .top_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .top_footer .footer_list {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style-type: none;
+    color: gray;
+}
+
+footer .mid_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+footer .mid_footer .social {
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+footer .mid_footer .social i {
+    border: 1px solid white;
+    padding: 13px;
+}
+
+footer .bottom_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+footer .last_footer{
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: gray;
+}
+
+footer .last_footer .policy{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+
+.contact {
+    margin-top: 60px;
+}
+
+.contact_details {
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contact_details .left_contact {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+
+.contact_details .left_contact .more_details {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 15px;
+}
+
+.contact_details .right_contact {
+    border: 1px solid lightgray;
+    padding: 30px 15px;
+    width: 50%;
+}
+
+input {
+    padding: 12px;
+    outline: none;
+    border: 1px solid lightgray;
+    margin-top: 10px;
+}
